@@ -73,7 +73,10 @@ export default defineConfig(() => {
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
-      allowedHosts: ['4173-izsdfwfez6m40wi67c5a3-18d5e49b.sg2.manus.computer'],
+      allowedHosts: [
+        '4173-izsdfwfez6m40wi67c5a3-18d5e49b.sg2.manus.computer',
+        'sb-1zz9avhry4a1.vercel.run',
+      ],
     },
   };
 });
