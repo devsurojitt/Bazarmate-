@@ -823,7 +823,7 @@ export default function App() {
             <button
               type="button"
               onClick={() => handleTabChange('calculator')}
-              className="flex items-center shrink-0 text-left cursor-pointer w-[min(55vw,250px)] sm:w-[250px]"
+              className="flex items-center shrink-0 text-left cursor-pointer w-[min(42vw,190px)] sm:w-[190px]"
               aria-label="BazarMate - Your Everyday Shopping Partner"
             >
               <BazarMateLogo className="w-full" />
