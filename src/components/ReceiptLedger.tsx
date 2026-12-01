@@ -377,7 +377,7 @@ export default function ReceiptLedger({
       text += `${socialDetails.join(' | ')}\n`;
       text += `${divider}\n`;
     }
-    text += `Generated with HisabPro\n`;
+    text += `Generated with BazarMate\n`;
     text += "```";
 
     navigator.clipboard.writeText(text).then(() => {
@@ -604,7 +604,7 @@ export default function ReceiptLedger({
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Receipt - HisabPro</title>
+  <title>Receipt - BazarMate</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+Bengali:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap');
     

@@ -1,5 +1,5 @@
   en: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "Compute purchase totals in real-time with automatic unit metrics",
     currencyLabel: "Currency",
     languageLabel: "Language",

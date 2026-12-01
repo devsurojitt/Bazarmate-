@@ -92,7 +92,7 @@ export interface TranslationSchema {
 
 export const translations: Record<LanguageCode, TranslationSchema> = {
   en: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "Compute purchase totals in real-time with automatic unit metrics",
     currencyLabel: "Currency",
     languageLabel: "Language",
@@ -191,7 +191,7 @@ export const translations: Record<LanguageCode, TranslationSchema> = {
     }
   },
   bn: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "স্বয়ংক্রিয় ইউনিট মেট্রিক্সের সাথে রিয়েল-টাইমে মোট মূল্য হিসাব করুন",
     currencyLabel: "মুদ্রা",
     languageLabel: "ভাষা",
@@ -290,7 +290,7 @@ export const translations: Record<LanguageCode, TranslationSchema> = {
     }
   },
   hi: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "स्वचालित यूनिट मेट्रिक्स के साथ वास्तविक समय में कुल मूल्य की गणना करें",
     currencyLabel: "मुद्रा",
     languageLabel: "भाषा",
@@ -390,7 +390,7 @@ export const translations: Record<LanguageCode, TranslationSchema> = {
   },
 
   es: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "Calcule los totales de compra en tiempo real con métricas de unidades automáticas",
     currencyLabel: "Moneda",
     languageLabel: "Idioma",
@@ -486,7 +486,7 @@ export const translations: Record<LanguageCode, TranslationSchema> = {
     }
   },
   fr: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "Calculez les totaux d'achat en temps réel",
     currencyLabel: "Devise",
     languageLabel: "Langue",
@@ -582,7 +582,7 @@ export const translations: Record<LanguageCode, TranslationSchema> = {
     }
   },
   ar: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "حساب الإجماليات في الوقت الحقيقي",
     currencyLabel: "العملة",
     languageLabel: "اللغة",
@@ -678,7 +678,7 @@ export const translations: Record<LanguageCode, TranslationSchema> = {
     }
   },
   zh: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "实时计算购买总额",
     currencyLabel: "货币",
     languageLabel: "语言",
@@ -774,7 +774,7 @@ export const translations: Record<LanguageCode, TranslationSchema> = {
     }
   },
   pt: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "Calcule totais de compra em tempo real",
     currencyLabel: "Moeda",
     languageLabel: "Idioma",
@@ -870,7 +870,7 @@ export const translations: Record<LanguageCode, TranslationSchema> = {
     }
   },
   ru: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "Вычисление итогов покупок в реальном времени",
     currencyLabel: "Валюта",
     languageLabel: "Язык",

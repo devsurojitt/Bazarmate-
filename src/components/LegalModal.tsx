@@ -32,7 +32,7 @@ export default function LegalModal({ isOpen, onClose, initialTab, language }: Le
   }> = {
     en: {
       title: 'Legal & Privacy Center',
-      subtitle: 'HisabPro Documentation',
+      subtitle: 'BazarMate Documentation',
       termsTab: 'Terms',
       privacyTab: 'Privacy',
       cookiesTab: 'Cookies',
@@ -42,7 +42,7 @@ export default function LegalModal({ isOpen, onClose, initialTab, language }: Le
     },
     bn: {
       title: 'আইনি ও গোপনীয়তা কেন্দ্র',
-      subtitle: 'HisabPro ডকুমেন্টেশন',
+      subtitle: 'BazarMate ডকুমেন্টেশন',
       termsTab: 'শর্তাবলী',
       privacyTab: 'গোপনীয়তা',
       cookiesTab: 'কুকি নীতি',
@@ -52,7 +52,7 @@ export default function LegalModal({ isOpen, onClose, initialTab, language }: Le
     },
     hi: {
       title: 'कानूनी और गोपनीयता केंद्र',
-      subtitle: 'HisabPro दस्तावेज़ीकरण',
+      subtitle: 'BazarMate दस्तावेज़ीकरण',
       termsTab: 'शर्तें',
       privacyTab: 'गोपनीयता',
       cookiesTab: 'कुकी नीति',
@@ -158,7 +158,7 @@ export default function LegalModal({ isOpen, onClose, initialTab, language }: Le
                     1. Agreement to Terms
                   </h4>
                   <p>
-                    By accessing or using the HisabPro application (the "App"), you agree to be bound by these Terms of Service. If you do not agree to all of these terms, you are prohibited from using this App.
+                    By accessing or using the BazarMate application (the "App"), you agree to be bound by these Terms of Service. If you do not agree to all of these terms, you are prohibited from using this App.
                   </p>
                 </div>
                 <div className="p-4 space-y-1.5">
@@ -166,7 +166,7 @@ export default function LegalModal({ isOpen, onClose, initialTab, language }: Le
                     2. Description of Service
                   </h4>
                   <p>
-                    HisabPro is a real-time weight-to-price calculator designed to compute shopping purchase totals based on product price per kilogram and product weight in grams or kilograms. It includes preset templates, custom currency selection, custom language selection, and a locally stored transaction ledger.
+                    BazarMate is a real-time weight-to-price calculator designed to compute shopping purchase totals based on product price per kilogram and product weight in grams or kilograms. It includes preset templates, custom currency selection, custom language selection, and a locally stored transaction ledger.
                   </p>
                 </div>
                 <div className="p-4 space-y-1.5">
@@ -174,7 +174,7 @@ export default function LegalModal({ isOpen, onClose, initialTab, language }: Le
                     3. Non-Commercial Personal License
                   </h4>
                   <p>
-                    We grant you a personal, non-commercial, non-exclusive, non-transferable, and revocable license to load and interact with HisabPro in your web browser. You may not reverse-engineer, exploit, or re-sell any portion of the App's source code without express developer permission.
+                    We grant you a personal, non-commercial, non-exclusive, non-transferable, and revocable license to load and interact with BazarMate in your web browser. You may not reverse-engineer, exploit, or re-sell any portion of the App's source code without express developer permission.
                   </p>
                 </div>
               </div>
@@ -186,7 +186,7 @@ export default function LegalModal({ isOpen, onClose, initialTab, language }: Le
                     4. Precision &amp; Financial Responsibility
                   </h4>
                   <p className="text-[14px] text-[#3C3C43] dark:text-[#EBEBF5]/90">
-                    <strong>Disclaimer on Calculation Accuracy:</strong> While mathematical conversions inside HisabPro are highly precise, the App is intended purely as a shopping aid. Real-world weights and retail checkout payments should always be verified at the point of sale.
+                    <strong>Disclaimer on Calculation Accuracy:</strong> While mathematical conversions inside BazarMate are highly precise, the App is intended purely as a shopping aid. Real-world weights and retail checkout payments should always be verified at the point of sale.
                   </p>
                 </div>
               </div>
@@ -213,7 +213,7 @@ export default function LegalModal({ isOpen, onClose, initialTab, language }: Le
                     7. Limitation of Liability
                   </h4>
                   <p>
-                    In no event shall the developer of HisabPro be liable for any direct, indirect, incidental, special, exemplary, or consequential damages arising in any way out of the use of this software.
+                    In no event shall the developer of BazarMate be liable for any direct, indirect, incidental, special, exemplary, or consequential damages arising in any way out of the use of this software.
                   </p>
                 </div>
               </div>
@@ -240,7 +240,7 @@ export default function LegalModal({ isOpen, onClose, initialTab, language }: Le
                     1. Offline-First Privacy Promise
                   </h4>
                   <p>
-                    HisabPro respects your right to privacy. Your daily shopping transactions, item logs, and calculations remain on your own device unless you explicitly opt into account sync.
+                    BazarMate respects your right to privacy. Your daily shopping transactions, item logs, and calculations remain on your own device unless you explicitly opt into account sync.
                   </p>
                 </div>
                 <div className="p-4 space-y-2">
@@ -281,7 +281,7 @@ export default function LegalModal({ isOpen, onClose, initialTab, language }: Le
                     5. Regulatory Compliance
                   </h4>
                   <p>
-                    Because we do not collect or sell personal data, HisabPro inherently aligns with GDPR and CCPA data minimization principles.
+                    Because we do not collect or sell personal data, BazarMate inherently aligns with GDPR and CCPA data minimization principles.
                   </p>
                 </div>
               </div>
@@ -296,7 +296,7 @@ export default function LegalModal({ isOpen, onClose, initialTab, language }: Le
                     1. Cookie Usage Statement
                   </h4>
                   <p>
-                    <strong>HisabPro does not write or use tracking or marketing cookies.</strong> Browser local storage is used solely to remember your preferences and receipt items.
+                    <strong>BazarMate does not write or use tracking or marketing cookies.</strong> Browser local storage is used solely to remember your preferences and receipt items.
                   </p>
                 </div>
                 <div className="p-4 space-y-1.5">

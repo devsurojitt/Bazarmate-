@@ -112,7 +112,7 @@ export default function SettingsView({
             )}
             <div className="min-w-0">
               <h3 className="ios-section-title text-[16px] text-[#1C1C1E] dark:text-white truncate">
-                {user ? user.displayName || 'Signed In User' : 'HisabPro Cloud Sync'}
+                {user ? user.displayName || 'Signed In User' : 'BazarMate Cloud Sync'}
               </h3>
               <p className="text-[13px] text-[#6B7280] dark:text-[#8E8E93] truncate">
                 {user
@@ -413,7 +413,7 @@ export default function SettingsView({
             <div className="flex items-center gap-3 min-w-0">
               <IosIconBadge icon={Share2} color="green" size="sm" />
               <span className="text-[15px] font-medium text-[#1C1C1E] dark:text-white truncate">
-                {isBn ? 'অ্যাপ শেয়ার করুন' : isHi ? 'ऐप शेयर करें' : 'Share HisabPro'}
+                {isBn ? 'অ্যাপ শেয়ার করুন' : isHi ? 'ऐप शेयर करें' : 'Share BazarMate'}
               </span>
             </div>
             <ChevronRight className="w-5 h-5 text-[#C7C7CC] dark:text-[#48484A] shrink-0" strokeWidth={2} />

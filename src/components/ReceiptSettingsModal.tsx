@@ -269,7 +269,7 @@ export default function ReceiptSettingsModal({ isOpen, onClose, language }: Rece
       bold: 'Bold',
       italic: 'Italic',
       save: 'Save Changes',
-      shopNamePlaceholder: 'Enter shop name (e.g., HisabPro)',
+      shopNamePlaceholder: 'Enter shop name (e.g., BazarMate)',
       ownerNamePlaceholder: 'Enter owner name (e.g., Market Weigher)',
       mobileNumber: 'Mobile Number',
       mobileNumberPlaceholder: 'Enter mobile number',
