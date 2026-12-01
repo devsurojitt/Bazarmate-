@@ -4,7 +4,7 @@ let content = fs.readFileSync('src/translations.ts', 'utf8');
 
 const additional = `
   es: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "Calcule los totales de compra en tiempo real con métricas de unidades automáticas",
     currencyLabel: "Moneda",
     languageLabel: "Idioma",
@@ -100,7 +100,7 @@ const additional = `
     }
   },
   fr: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "Calculez les totaux d'achat en temps réel",
     currencyLabel: "Devise",
     languageLabel: "Langue",
@@ -196,7 +196,7 @@ const additional = `
     }
   },
   ar: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "حساب الإجماليات في الوقت الحقيقي",
     currencyLabel: "العملة",
     languageLabel: "اللغة",
@@ -292,7 +292,7 @@ const additional = `
     }
   },
   zh: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "实时计算购买总额",
     currencyLabel: "货币",
     languageLabel: "语言",
@@ -388,7 +388,7 @@ const additional = `
     }
   },
   pt: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "Calcule totais de compra em tempo real",
     currencyLabel: "Moeda",
     languageLabel: "Idioma",
@@ -484,7 +484,7 @@ const additional = `
     }
   },
   ru: {
-    appName: "HisabPro",
+    appName: "BazarMate",
     appSubtitle: "Вычисление итогов покупок в реальном времени",
     currencyLabel: "Валюта",
     languageLabel: "Язык",

@@ -39,6 +39,7 @@ import {
   SavedReceiptSnapshot
 } from './types';
 import { Helmet } from 'react-helmet-async';
+import { BazarMateLogo } from './assets/Logo';
 import PriceBreakdown from './components/PriceBreakdown';
 import QuickPresets from './components/QuickPresets';
 import ReceiptLedger from './components/ReceiptLedger';
@@ -617,8 +618,8 @@ export default function App() {
     try {
       if (navigator.share) {
         await navigator.share({
-          title: 'HisabPro',
-          text: 'HisabPro - Weight-to-Price Calculator',
+          title: 'BazarMate',
+          text: 'BazarMate - Weight-to-Price Calculator',
           url: window.location.href,
         });
       } else {
@@ -665,24 +666,24 @@ export default function App() {
 
       {/* Dynamic SEO Metadata using react-helmet-async */}
       <Helmet>
-        <title>{showAbout ? 'About the Developer - HisabPro' : 'HisabPro - Weight-to-Price Calculator'}</title>
+        <title>{showAbout ? 'About the Developer - BazarMate' : 'BazarMate - Weight-to-Price Calculator'}</title>
         <meta
           name="description"
           content={showAbout
-            ? 'Learn about Dev Surojit, the creator of HisabPro — a lightweight, elegant, and highly portable shopping & kitchen utility.'
+            ? 'Learn about Dev Surojit, the creator of BazarMate — a lightweight, elegant, and highly portable shopping & kitchen utility.'
             : 'Calculate dynamic item prices instantly based on weight in grams or kilograms. Perfect for kitchen use and smart grocery shopping. Features template presets, receipts, and multilingual support.'}
         />
-        <meta name="keywords" content="hisabpro, weight to price calculator, price per kg, gram calculator, grocery cost estimator, weight calculator, shopping cost calculator, dev surojit, cooking utility, shopping ledger" />
+        <meta name="keywords" content="bazarmate, weight to price calculator, price per kg, gram calculator, grocery cost estimator, weight calculator, shopping cost calculator, dev surojit, cooking utility, shopping ledger" />
         <link rel="canonical" href={showAbout ? 'https://ais-pre-vjuqhzsxkkl3iqs2vvi3ck-225145558881.asia-east1.run.app/about' : 'https://ais-pre-vjuqhzsxkkl3iqs2vvi3ck-225145558881.asia-east1.run.app/'} />
 
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://ais-pre-vjuqhzsxkkl3iqs2vvi3ck-225145558881.asia-east1.run.app/" />
-        <meta property="og:title" content={showAbout ? 'About the Developer - HisabPro' : 'HisabPro - Weight-to-Price Calculator'} />
+        <meta property="og:title" content={showAbout ? 'About the Developer - BazarMate' : 'BazarMate - Weight-to-Price Calculator'} />
         <meta
           property="og:description"
           content={showAbout
-            ? 'Learn about Dev Surojit, the creator of HisabPro.'
+            ? 'Learn about Dev Surojit, the creator of BazarMate.'
             : 'Calculate dynamic item prices instantly based on weight in grams or kilograms. Perfect for kitchen use and smart grocery shopping.'}
         />
         <meta property="og:image" content="https://iili.io/CEHedKl.png" />
@@ -690,11 +691,11 @@ export default function App() {
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:url" content="https://ais-pre-vjuqhzsxkkl3iqs2vvi3ck-225145558881.asia-east1.run.app/" />
-        <meta name="twitter:title" content={showAbout ? 'About the Developer - HisabPro' : 'HisabPro - Weight-to-Price Calculator'} />
+        <meta name="twitter:title" content={showAbout ? 'About the Developer - BazarMate' : 'BazarMate - Weight-to-Price Calculator'} />
         <meta
           name="twitter:description"
           content={showAbout
-            ? 'Learn about Dev Surojit, the creator of HisabPro.'
+            ? 'Learn about Dev Surojit, the creator of BazarMate.'
             : 'Calculate dynamic item prices instantly based on weight in grams or kilograms. Perfect for kitchen use and smart grocery shopping.'}
         />
         <meta name="twitter:image" content="https://iili.io/CEHedKl.png" />
@@ -704,10 +705,10 @@ export default function App() {
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebApplication",
-            "name": "HisabPro",
-            "alternateName": "HisabPro Weight-to-Price Calculator",
+            "name": "BazarMate",
+            "alternateName": "BazarMate Weight-to-Price Calculator",
             "url": "https://ais-pre-vjuqhzsxkkl3iqs2vvi3ck-225145558881.asia-east1.run.app/",
-            "description": "HisabPro is an elegant, responsive weight-to-price calculator designed to compute shopping purchase totals based on product price per kilogram and product weight in grams or kilograms.",
+            "description": "BazarMate is an elegant, responsive weight-to-price calculator designed to compute shopping purchase totals based on product price per kilogram and product weight in grams or kilograms.",
             "applicationCategory": "ShoppingApplication, UtilityApplication",
             "operatingSystem": "All",
             "browserRequirements": "Requires HTML5, CSS3, and JavaScript",
@@ -770,7 +771,7 @@ export default function App() {
               {/* Bio Box */}
               <div className="w-full bg-[#F2F2F7] dark:bg-[#2C2C2E] border border-[#E5E5EA] dark:border-[#38383A] rounded-[14px] p-4 mb-5 text-center">
                 <p className="text-[14px] sm:text-[15px] text-[#3C3C43] dark:text-[#EBEBF5]/90 leading-[1.45]">
-                  Hi! I created HisabPro to make everyday weight-to-price calculations instant and seamless. Feel free to explore my developer portfolio to view more projects!
+                  Hi! I created BazarMate to make everyday weight-to-price calculations instant and seamless. Feel free to explore my developer portfolio to view more projects!
                 </p>
               </div>
 
@@ -822,17 +823,10 @@ export default function App() {
             <button
               type="button"
               onClick={() => handleTabChange('calculator')}
-              className="flex items-center gap-3 shrink-0 text-left cursor-pointer"
+              className="flex items-center shrink-0 text-left cursor-pointer w-[min(55vw,250px)] sm:w-[250px]"
+              aria-label="BazarMate - Your Everyday Shopping Partner"
             >
-              <img
-                src="https://iili.io/C8wmhYP.png"
-                alt="HisabPro Logo"
-                className="w-10 h-10 sm:w-11 sm:h-11 object-cover rounded-full border border-[#E5E5EA] dark:border-[#38383A] shadow-[0_1px_2px_rgba(0,0,0,0.06)]"
-                referrerPolicy="no-referrer"
-              />
-              <h1 className="ios-heading-large text-[26px] sm:text-[30px] text-[#000000] dark:text-white leading-none whitespace-nowrap">
-                {t.appName}
-              </h1>
+              <BazarMateLogo className="w-full" />
             </button>
 
             {/* Desktop iOS Segmented Tab Navigation */}
@@ -1320,7 +1314,7 @@ export default function App() {
                 </span>
                 <div className="w-full bg-[#F2F2F7] dark:bg-[#2C2C2E] border border-[#E5E5EA] dark:border-[#38383A] rounded-[14px] p-4 mb-5 text-center">
                   <p className="text-[14px] sm:text-[15px] text-[#3C3C43] dark:text-[#EBEBF5]/90 leading-[1.45]">
-                    Hi! I created HisabPro to make everyday weight-to-price calculations instant and seamless. Feel free to explore my developer portfolio to view more projects!
+                    Hi! I created BazarMate to make everyday weight-to-price calculations instant and seamless. Feel free to explore my developer portfolio to view more projects!
                   </p>
                 </div>
                 <a

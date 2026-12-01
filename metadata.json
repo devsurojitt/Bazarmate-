@@ -1,5 +1,5 @@
 {
-  "name": "HisabPro",
+  "name": "BazarMate",
   "description": "A real-time calculator to compute total price from weight in grams and price per kilogram, featuring responsive design, common grocery quick-presets, custom weight units, and transaction logs.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

@@ -86,7 +86,7 @@ export default function SupportView({
         </span>
         <div className="bg-white dark:bg-[#1C1C1E] rounded-[16px] border border-[#E5E5EA] dark:border-[#38383A] divide-y divide-[#E5E5EA] dark:divide-[#38383A] overflow-hidden shadow-[0_1px_3px_rgba(0,0,0,0.04)]">
           <a
-            href="mailto:surojitdas8125@gmail.com?subject=HisabPro%20Support"
+            href="mailto:surojitdas8125@gmail.com?subject=BazarMate%20Support"
             className="min-h-[56px] px-4 py-3 flex items-center justify-between gap-3 hover:bg-[#F2F2F7] dark:hover:bg-[#2C2C2E] transition-colors"
           >
             <div className="flex items-center gap-3 min-w-0">
