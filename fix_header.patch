@@ -1,0 +1,62 @@
+--- src/App.tsx
++++ src/App.tsx
+@@ -610,7 +610,8 @@
+           </div>
+ 
+           {/* Quick Settings Switchers */}
+-          <div className="flex flex-wrap items-center gap-2 self-start sm:self-center">
++          <div className="flex flex-col items-end gap-2 self-start sm:self-center">
++            <div className="flex flex-wrap items-center gap-2">
+             {/* Currency Switcher */}
+             <div className="flex items-center gap-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xs border border-slate-200 dark:border-slate-800 p-1 rounded-xl">
+               <Coins className="w-4 h-4 text-slate-400 ml-2" />
+@@ -644,24 +645,6 @@
+               </select>
+             </div>
+ 
+-            {/* Budget Mode Toggle */}
+-            <motion.button
+-              whileHover={{ scale: 1.05 }}
+-              whileTap={{ scale: 0.95 }}
+-              onClick={() => setBudgetMode(!budgetMode)}
+-              className={`p-2.5 rounded-xl border transition-colors flex items-center justify-center cursor-pointer shadow-xs gap-1.5 ${
+-                budgetMode
+-                  ? 'bg-purple-100 dark:bg-purple-900/50 border-purple-200 dark:border-purple-800 text-purple-700 dark:text-purple-300'
+-                  : 'border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xs hover:bg-slate-100 dark:hover:bg-slate-800/80 text-slate-500 dark:text-slate-400'
+-              }`}
+-              title={selectedLanguage === 'bn' ? 'বাজেট মোড' : selectedLanguage === 'hi' ? 'बजट मोड' : 'Budget Mode'}
+-            >
+-              <DollarSign className="w-4 h-4" />
+-              <span className="text-[10px] font-bold uppercase tracking-wider hidden sm:inline">
+-                {selectedLanguage === 'bn' ? 'বাজেট' : selectedLanguage === 'hi' ? 'बजट' : 'Budget'}
+-              </span>
+-            </motion.button>
+-
+             {/* Three-Dot Settings Dropdown Menu for Theme */}
+             <div className="relative" ref={menuRef}>
+               <motion.button
+@@ -788,6 +771,25 @@
+                 )}
+               </AnimatePresence>
+             </div>
++            </div>
++
++            {/* Budget Mode Toggle */}
++            <motion.button
++              whileHover={{ scale: 1.05 }}
++              whileTap={{ scale: 0.95 }}
++              onClick={() => setBudgetMode(!budgetMode)}
++              className={`p-2.5 rounded-xl border transition-colors flex items-center justify-center cursor-pointer shadow-xs gap-1.5 ${
++                budgetMode
++                  ? 'bg-purple-100 dark:bg-purple-900/50 border-purple-200 dark:border-purple-800 text-purple-700 dark:text-purple-300'
++                  : 'border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xs hover:bg-slate-100 dark:hover:bg-slate-800/80 text-slate-500 dark:text-slate-400'
++              }`}
++              title={selectedLanguage === 'bn' ? 'বাজেট মোড' : selectedLanguage === 'hi' ? 'बजट मोड' : 'Budget Mode'}
++            >
++              <DollarSign className="w-4 h-4" />
++              <span className="text-[10px] font-bold uppercase tracking-wider hidden sm:inline">
++                {selectedLanguage === 'bn' ? 'বাজেট' : selectedLanguage === 'hi' ? 'बजट' : 'Budget'}
++              </span>
++            </motion.button>
+           </div>
+         </header>

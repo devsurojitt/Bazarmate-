@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Noto Sans Bengali", "Noto Sans Devanagari", sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Noto Sans Bengali", "Noto Sans Devanagari", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, "Noto Sans Bengali", "Noto Sans Devanagari", monospace;
+}
+
+html,
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Noto Sans Bengali", "Noto Sans Devanagari", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #F2F2F7;
+  color: #1C1C1E;
+  min-height: 100vh;
+}
+
+html.dark body {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+/* iOS Primary Action & Typography Helpers */
+.ios-heading-large {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Noto Sans Bengali", "Noto Sans Devanagari", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.ios-section-title {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Noto Sans Bengali", "Noto Sans Devanagari", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.ios-btn-primary {
+  background-color: #007AFF;
+  color: #FFFFFF;
+  transition: background-color 0.16s cubic-bezier(0.16, 1, 0.3, 1), transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.ios-btn-primary:hover {
+  background-color: #0066D6;
+}
+.ios-btn-primary:active {
+  background-color: #0055B8;
+}
+html.dark .ios-btn-primary {
+  background-color: #0A84FF;
+}
+html.dark .ios-btn-primary:hover {
+  background-color: #2693FF;
+}
+
+/* Native iOS Slider Track & Thumb */
+input[type=range].ios-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #D1D1D6;
+  height: 5px;
+  border-radius: 9999px;
+  outline: none;
+}
+html.dark input[type=range].ios-slider {
+  background: #3A3A3C;
+}
+input[type=range].ios-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 0.5px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2), 0 0 1px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+input[type=range].ios-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.08);
+}
+input[type=range].ios-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 0.5px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2), 0 0 1px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+/* Custom scrollbar styling */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #C7C7CC;
+  border-radius: 9999px;
+}
+html.dark .scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #48484A;
+}
+
+/* Print CSS to isolate and beautifully render thermal receipt */
+@media print {
+  body {
+    background: white !important;
+    background-image: none !important;
+    color: black !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body > *:not(#printable-receipt) {
+    display: none !important;
+  }
+
+  #printable-receipt {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 400px !important;
+    margin: 40px auto !important;
+    padding: 24px !important;
+    border: 1px solid #E5E5EA !important;
+    border-radius: 12px !important;
+    background: white !important;
+    box-shadow: none !important;
+    font-family: ui-monospace, "SF Mono", SFMono-Regular, "Noto Sans Bengali", "Noto Sans Devanagari", monospace !important;
+  }
+}
+
+@keyframes button-click-pulse {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(0.96);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-btn-click {
+  animation: button-click-pulse 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}

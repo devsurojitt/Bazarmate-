@@ -1,0 +1,6 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://ais-pre-vjuqhzsxkkl3iqs2vvi3ck-225145558881.asia-east1.run.app/sitemap.xml
